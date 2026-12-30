@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.makesense.app",
+      "sha256_cert_fingerprints": [
+        "43:75:18:A8:63:C4:98:AD:9F:7D:14:98:08:14:86:56:10:80:DB:B4:59:06:8C:D0:DB:18:0D:D2:72:0D:16:7C"
+      ]
+    }
+  }
+]
